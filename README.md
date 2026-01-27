@@ -1,10 +1,25 @@
+# Webdesign7
+
+## Overview
+Webdesign7 focuses on refining UI consistency and layout balance. The project experiments with component spacing, alignment, and styling patterns.
+
+## Tech Stack
+- HTML
+- CSS
+- JavaScript
+
+## Development Notes
+Developed through **vibe coding**, emphasizing hands-on experimentation and iterative UI improvements.
+
+## How to Run
+Open the `index.html` file in a browser to view the project.
+
 # 3D PORTFOLIO - Prasidh P Shetty
 
-**[Live demo](https://prasidhshetty.in)**
+**[Live demo](https://7.prasidhshetty.in)**
 
 A modern 3D interactive portfolio website showcasing my work as a Web Designer and Full-Stack Developer. Built with Three.js, GSAP animations, and modern web technologies.
 
-![Home page screenshot](public/social/screenshot.png?raw=true "Home page screenshot")
 
 ## Features
 
